@@ -13,6 +13,9 @@ TODO:
 Add install instructions for FreeBSD,OpenBSD and Gentoo.
 
 
-== Database Setup ==
+== Database: ==
 
-
+1. Database Setup
+2. Backup Database
+3. Restoring database.
+4. Locking down postgresql
