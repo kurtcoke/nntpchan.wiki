@@ -16,6 +16,9 @@ Add install instructions for FreeBSD,OpenBSD and Gentoo.
 == Database: ==
 
 1. Database Setup
+<p>
 2. Backup Database
+<p>
 3. Restoring database.
+<p>
 4. Locking down postgresql
