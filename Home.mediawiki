@@ -15,7 +15,7 @@ Add install instructions for FreeBSD,OpenBSD and Gentoo.
 
 == Database: ==
 
-1. Database Setup
+*[https://github.com/kurtcoke/nntpchan/wiki/Database-Setup Database Setup]
 <p>
 2. Backup Database
 <p>
