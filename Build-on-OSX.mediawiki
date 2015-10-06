@@ -1,0 +1,25 @@
+## requirements ##
+
+* OSX Yosemite
+* go 1.4 or higher
+* libsodium 1.0 or higher
+* imagemagick
+* ffmpegthumbnailer
+* sox
+
+For this guide I'm assuming you are using homebrew to install packages.
+Start by updating and upgrading homnebrew:
+<pre>
+
+$ brew update && brew upgrade
+
+$ brew install libsodium sox imagemagick ffmpegthumbnailer
+
+$ go get github.com/majestrate/srndv2
+
+$ go install github.com/majestrate/srndv2
+
+# See if you can find it here:
+
+$ ls ~/work/bin 
+</pre>
