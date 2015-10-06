@@ -1,0 +1,5 @@
+Welcome to the nntpchan wiki!
+
+Build Instructions:
+
+*[https://github.com/kurtcoke/nntpchan/wiki/Build-on-Debian Build on Debian]
