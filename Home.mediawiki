@@ -6,5 +6,8 @@ Build Instructions:
 
 *[https://github.com/kurtcoke/nntpchan/wiki/Build-on-OSX Build on OSX]
 
+
+
+
 TODO:
 Add install instructions for FreeBSD,OpenBSD and Gentoo.
