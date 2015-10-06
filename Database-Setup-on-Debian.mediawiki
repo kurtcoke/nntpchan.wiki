@@ -1,0 +1,24 @@
+== Postgres on Debian: ==
+
+<pre>
+# apt-get install postgresql postgresql-client
+</pre>
+
+Setting up postgres (as root)
+<pre>
+Become postgres user
+# su postgres
+</pre>
+
+Open postgresql Shell
+<pre>
+$ psql
+</pre>
+
+You'll get a prompt, enter the following:
+<pre>
+psql # CREATE ROLE srnduser WITH LOGIN PASSWORD 'srndpassword';
+psql # CREATE DATABASE srnd WITH ENCODING 'UTF8' OWNER srnduser;
+</pre>
+
+Change the username and password as desired.
