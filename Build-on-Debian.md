@@ -3,7 +3,7 @@
 
 ## requirements ##
 
-* linux or freebsd
+* Should work on Debian and Ubuntu
 * go 1.4 or higher
 * libsodium 1.0 or higher
 * imagemagick
