@@ -1,0 +1,1 @@
+*[https://github.com/kurtcoke/nntpchan/wiki/Database-Setup-on-Debian Database Setup On Debian]
