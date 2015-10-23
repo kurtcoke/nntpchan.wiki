@@ -1,1 +1,2 @@
 *[https://github.com/kurtcoke/nntpchan/wiki/Database-Setup-on-Debian Database Setup On Debian]
+*[https://github.com/kurtcoke/nntpchan/wiki/Database-Setup-on-OSX Database Setup on OSX]
